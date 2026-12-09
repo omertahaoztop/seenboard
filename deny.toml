@@ -4,6 +4,8 @@ all-features = true
 
 [advisories]
 yanked = "deny"
+# Temporary until chrono is replaced with jiff or time.
+ignore = ["RUSTSEC-2026-0543"]
 
 [licenses]
 allow = [
